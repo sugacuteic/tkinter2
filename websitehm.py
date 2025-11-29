@@ -1,0 +1,11 @@
+from tkinter import *
+screen = Tk()
+screen.geometry("600x600")
+screen.config(background= "white", relief = GROOVE, borderwidth = 10)
+Label(screen, text = "website", fg = "black", bg = "white").place(x = 300, y = 70)
+Label(screen, text = "enter your username:", fg = "black", bg = "white").place(x = 80, y = 100)
+Label(screen, text = "enter your password:", fg = "black", bg = "white").place(x = 80, y = 200)
+Entry(screen, bg = "white", fg = "black", width = 25, font = ("Arial 15 ")).place(x = 200, y = 100)
+Entry(screen, bg = "white", fg = "black", width = 25, font = ("Arial 15 ")).place(x = 200, y = 200)
+Button(screen, text = "submit", bg = "red", fg = "black", width = 10, height = 3, borderwidth = 3, relief = "sunken").place(x = 300, y = 300)
+screen.mainloop()
